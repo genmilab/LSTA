@@ -68,6 +68,25 @@ As reported in the paper:
 <em><b>Fig. 4.</b> Robustness to support contamination across six subject-labeled datasets. 0%, 25% or 50% of the support windows are replaced with windows from another subject of a different diagnostic class. Curves show mean macro-F1 across five backbone seeds and five support draws per seed.</em>
 </p>
 
+### Representation analysis
+
+<p align="center">
+<img src="./docs/assets/appendix/app_fig05.png" alt="Figure 5. t-SNE of pre-classifier features on APAVA" width="100%"/>
+<br/><em><b>Figure 5.</b> t-SNE of pre-classifier features on APAVA</em>
+</p>
+
+<p align="center">
+<img src="./docs/assets/appendix/app_fig13.png" alt="Figure 13. t-SNE of ADFTD pre-classifier features" width="100%"/>
+<br/><em><b>Figure 13.</b> t-SNE of ADFTD pre-classifier features</em>
+</p>
+
+### Where the adaptation goes
+
+<p align="center">
+<img src="./docs/assets/appendix/app_fig11.png" alt="Figure 11. Distributions of LayerNorm updates" width="100%"/>
+<br/><em><b>Figure 11.</b> Distributions of LayerNorm updates</em>
+</p>
+
 ## Appendix
 
 <details>
@@ -77,11 +96,6 @@ Additional figures and tables from the paper's appendix. Full captions are in th
 
 <details open>
 <summary><b>Appendix figures</b> (click to collapse)</summary>
-
-<p align="center">
-<img src="./docs/assets/appendix/app_fig05.png" alt="Figure 5. t-SNE of pre-classifier features on APAVA" width="100%"/>
-<br/><em><b>Figure 5.</b> t-SNE of pre-classifier features on APAVA</em>
-</p>
 
 <p align="center">
 <img src="./docs/assets/appendix/app_fig06.png" alt="Figure 6. Effect of the adaptation subspace rank" width="100%"/>
@@ -109,18 +123,8 @@ Additional figures and tables from the paper's appendix. Full captions are in th
 </p>
 
 <p align="center">
-<img src="./docs/assets/appendix/app_fig11.png" alt="Figure 11. Distributions of LayerNorm updates" width="100%"/>
-<br/><em><b>Figure 11.</b> Distributions of LayerNorm updates</em>
-</p>
-
-<p align="center">
 <img src="./docs/assets/appendix/app_fig12.png" alt="Figure 12. t-SNE of representations for the frozen backbone and adaptation methods" width="80%"/>
 <br/><em><b>Figure 12.</b> t-SNE of representations for the frozen backbone and adaptation methods</em>
-</p>
-
-<p align="center">
-<img src="./docs/assets/appendix/app_fig13.png" alt="Figure 13. t-SNE of ADFTD pre-classifier features" width="100%"/>
-<br/><em><b>Figure 13.</b> t-SNE of ADFTD pre-classifier features</em>
 </p>
 
 </details>
