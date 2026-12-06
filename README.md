@@ -304,6 +304,3 @@ This project builds on TeCh and [Medformer](https://github.com/DL4mHealth/Medfor
 
 ## 📨 Contact
 For questions or collaboration, please open an [issue](https://github.com/adinathdukre/LSTA/issues) or reach out to [Adinath Dukre](https://github.com/adinathdukre).
-
-> [!IMPORTANT]
-> LSTA is intended for research only. It is not approved for clinical use and must not inform any diagnostic or treatment decision.
